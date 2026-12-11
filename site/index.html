@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Code RAG · pipeline inspector</title>
+<meta name="description" content="Retrieval over the FDA Food Code 2022: contextual chunks, hybrid search, a Claude reranker, cited answers and measured evals.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%23257de0%22/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Retrieval-augmented generation · measured</p>
+    <h1>Ask the FDA Food Code</h1>
+    <p class="lede">A search pipeline over the 2022 Food Code (Chapters 1–8). Every stage is visible below, and every
+      design choice was kept or dropped based on an eval set, not on taste.</p>
+    <div class="kpis" id="kpis"></div>
+    <p class="links"><a href="https://github.com/AlessandroTrimarco/foodcode-rag">Code on GitHub</a></p>
+  </header>
+
+  <section>
+    <h2>How a question flows</h2>
+    <ol class="flow">
+      <li><b>Chunk by Code section.</b> The PDF is parsed into one chunk per section (§ 3-501.16 …), with its chapter › part › subpart path.</li>
+      <li><b>Contextual retrieval.</b> At index time Claude Haiku reads each Part and writes 1–2 sentences per chunk in an operator's words. § 3-501.16 is headed "Time/Temperature Control for Safety Food, Hot and Cold Holding"; its context asks "what temperature must TCS food be kept at on the line or in the walk-in".</li>
+      <li><b>Two retrievers.</b> BM25 with English stems catches exact terms (135°F, "shellstock"); EmbeddingGemma vectors catch meaning. Reciprocal Rank Fusion merges the lists.</li>
+      <li><b>Listwise reranking.</b> Claude Haiku reads the top 20 together and grades each 0–3 for whether it answers the question.</li>
+      <li><b>Cited answer or a refusal.</b> Only passages graded 2–3 reach the answer model. If none qualify, it says so instead of guessing.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Recorded runs, stage by stage</h2>
+    <p class="note">Real outputs saved from the pipeline, replayed here so the page needs no API key. Click any passage to read it.</p>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div id="run"></div>
+  </section>
+
+  <section>
+    <h2>What each stage is worth</h2>
+    <div class="card" id="evals"></div>
+  </section>
+
+  <section>
+    <h2>Try the keyword stage live</h2>
+    <p class="note">This box runs BM25 over the same contextual chunks, in your browser. It is only the first stage. The vectors, reranker and answer need models, so they appear in the recorded runs above.</p>
+    <input id="q" type="search" placeholder="e.g. cooling cooked rice, bare hand contact, ice machine" autocomplete="off">
+    <div id="live"></div>
+  </section>
+
+  <footer>
+    Source text: FDA Food Code 2022 (U.S. federal government work, public domain). This is a retrieval demo, not legal advice;
+    your jurisdiction's adopted code may differ.
+  </footer>
+</main>
+
+<dialog id="passage"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="passage-body"></div></dialog>
+<div id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>

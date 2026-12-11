@@ -1,0 +1,104 @@
+{
+ "questions": 68,
+ "chunks": 498,
+ "rows": [
+  {
+   "key": "bm25",
+   "name": "BM25 keyword search",
+   "hit1": 0.4852941176470588,
+   "hit5": 0.7352941176470589,
+   "section5": 0.7647058823529411,
+   "mrr10": 0.5884803921568628,
+   "seconds": 0.003717341843773337,
+   "misses": [
+    "What does a cutting board or prep table surface need to be like so it passes inspection, and do I have to be able to take equipment apart to clean it?",
+    "What happens if I don't let the health inspector in?",
+    "If a cook tells me they have symptoms or have been exposed to an illness, what am I supposed to do?",
+    "Do we need our own equipment to clean our garbage cans and dumpsters, or can we hire someone?",
+    "Do dishes need to be scraped or soaked before they go through washing?",
+    "What do I have to do to keep bugs and rodents out of my restaurant?",
+    "If we spray for bugs in the kitchen, what do we have to do to protect the food and dishes?",
+    "Can customers serve themselves raw meat or fish from a self-serve display?",
+    "Does packaged food we sell have to meet the federal rules for what a product with a certain name must contain?",
+    "Does the restaurant bathroom door have to close by itself?",
+    "When can an employee who had Salmonella come back to handling food?",
+    "When should we clean floors and walls in the kitchen? Can we do it during service?",
+    "If I buy an existing restaurant, can I keep using the previous owner's health permit?",
+    "Does an unopened shelf-stable canned food need to be kept refrigerated?",
+    "What can we use to scrub pots and prep surfaces to get them properly clean?",
+    "As the shift manager, can I let delivery drivers or visitors walk through the kitchen?",
+    "What chemicals am I allowed to keep in the restaurant?",
+    "How big does the wastewater tank on my food truck need to be?"
+   ]
+  },
+  {
+   "key": "bm25+ctx",
+   "name": "BM25 + contextual chunks",
+   "hit1": 0.6617647058823529,
+   "hit5": 0.8529411764705882,
+   "section5": 0.8970588235294118,
+   "mrr10": 0.7572012138188609,
+   "seconds": 0.0037637878866756663,
+   "misses": [
+    "How hot does the wash water need to be in our commercial dishwasher?",
+    "What happens if I don't let the health inspector in?",
+    "If a cook tells me they have symptoms or have been exposed to an illness, what am I supposed to do?",
+    "What kind of rinse aid or drying agent are we allowed to use in the dish machine?",
+    "How long can a temporary food stand at a festival or event operate?",
+    "If we spray for bugs in the kitchen, what do we have to do to protect the food and dishes?",
+    "What does it mean when the health inspector says a sick cook is 'restricted' instead of sent home?",
+    "Does the restaurant bathroom door have to close by itself?",
+    "When should we clean floors and walls in the kitchen? Can we do it during service?",
+    "If I buy an existing restaurant, can I keep using the previous owner's health permit?"
+   ]
+  },
+  {
+   "key": "dense+ctx",
+   "name": "EmbeddingGemma vectors + contextual chunks",
+   "hit1": 0.8088235294117647,
+   "hit5": 0.9558823529411765,
+   "section5": 0.9558823529411765,
+   "mrr10": 0.8685457516339871,
+   "seconds": 0.11160803542417638,
+   "misses": [
+    "What happens if I don't let the health inspector in?",
+    "How long can a temporary food stand at a festival or event operate?",
+    "Our dishwasher sanitizes with chemicals. Can we use any rinse aid or drying agent in it?"
+   ]
+  },
+  {
+   "key": "hybrid+ctx",
+   "name": "Hybrid (BM25 + vectors, RRF) + contextual chunks",
+   "hit1": 0.7647058823529411,
+   "hit5": 0.9852941176470589,
+   "section5": 0.9852941176470589,
+   "mrr10": 0.8455882352941176,
+   "seconds": 0.22617625839569988,
+   "misses": [
+    "What happens if I don't let the health inspector in?"
+   ]
+  },
+  {
+   "key": "hybrid+ctx+rerank",
+   "name": "Hybrid + contextual chunks + Claude Haiku reranker",
+   "hit1": 0.9264705882352942,
+   "hit5": 1.0,
+   "section5": 1.0,
+   "mrr10": 0.9595588235294118,
+   "seconds": 12.035117387771606,
+   "misses": []
+  },
+  {
+   "key": "bm25+ctx+rerank",
+   "name": "BM25 + contextual chunks + Claude Haiku reranker (no vectors)",
+   "hit1": 0.8823529411764706,
+   "hit5": 0.9852941176470589,
+   "section5": 0.9852941176470589,
+   "mrr10": 0.9289215686274509,
+   "seconds": 11.01606501901851,
+   "misses": [
+    "What happens if I don't let the health inspector in?"
+   ]
+  }
+ ]
+}

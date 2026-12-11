@@ -1,0 +1,60 @@
+{
+ "questions": 68,
+ "chunks": 498,
+ "rows": [
+  {
+   "key": "bm25",
+   "name": "BM25 keyword search",
+   "hit1": 0.4852941176470588,
+   "hit5": 0.7352941176470589,
+   "section5": 0.7647058823529411,
+   "mrr10": 0.5884803921568628,
+   "seconds": 0.003717341843773337
+  },
+  {
+   "key": "bm25+ctx",
+   "name": "BM25 + contextual chunks",
+   "hit1": 0.6617647058823529,
+   "hit5": 0.8529411764705882,
+   "section5": 0.8970588235294118,
+   "mrr10": 0.7572012138188609,
+   "seconds": 0.0037637878866756663
+  },
+  {
+   "key": "dense+ctx",
+   "name": "EmbeddingGemma vectors + contextual chunks",
+   "hit1": 0.8088235294117647,
+   "hit5": 0.9558823529411765,
+   "section5": 0.9558823529411765,
+   "mrr10": 0.8685457516339871,
+   "seconds": 0.11160803542417638
+  },
+  {
+   "key": "hybrid+ctx",
+   "name": "Hybrid (BM25 + vectors, RRF) + contextual chunks",
+   "hit1": 0.7647058823529411,
+   "hit5": 0.9852941176470589,
+   "section5": 0.9852941176470589,
+   "mrr10": 0.8455882352941176,
+   "seconds": 0.22617625839569988
+  },
+  {
+   "key": "hybrid+ctx+rerank",
+   "name": "Hybrid + contextual chunks + Claude Haiku reranker",
+   "hit1": 0.9264705882352942,
+   "hit5": 1.0,
+   "section5": 1.0,
+   "mrr10": 0.9595588235294118,
+   "seconds": 12.035117387771606
+  },
+  {
+   "key": "bm25+ctx+rerank",
+   "name": "BM25 + contextual chunks + Claude Haiku reranker (no vectors)",
+   "hit1": 0.8823529411764706,
+   "hit5": 0.9852941176470589,
+   "section5": 0.9852941176470589,
+   "mrr10": 0.9289215686274509,
+   "seconds": 11.01606501901851
+  }
+ ]
+}

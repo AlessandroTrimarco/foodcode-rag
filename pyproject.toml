@@ -1,0 +1,9 @@
+[project]
+name = "foodcode-rag"
+version = "0.1.0"
+description = "Retrieval over the FDA Food Code: contextual chunks, hybrid search, a Claude reranker and evals"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

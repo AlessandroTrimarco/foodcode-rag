@@ -1,0 +1,1047 @@
+[
+ {
+  "question": "How long can I keep a big pot of chili hot on the line, and at what temperature?",
+  "bm25": [
+   "bc5af16165d5",
+   "709354a65325",
+   "991a25c61b90",
+   "0756c70f33a4",
+   "412870339981",
+   "b4e4ac46c028",
+   "1efa852b84e5",
+   "0fab6a2070a6"
+  ],
+  "dense": [
+   "0fab6a2070a6",
+   "1efa852b84e5",
+   "991a25c61b90",
+   "fc5e695aad15",
+   "c405e89e01fa",
+   "8ad4c0772db6",
+   "1a16a4174968",
+   "75fb9684058f"
+  ],
+  "fused": [
+   "991a25c61b90",
+   "0fab6a2070a6",
+   "1efa852b84e5",
+   "709354a65325",
+   "d33d3c1c04b6",
+   "bc5af16165d5",
+   "b4e4ac46c028",
+   "a0227068352c",
+   "0756c70f33a4",
+   "e42be2da2aef",
+   "1a16a4174968",
+   "5b7328570816",
+   "fe4b5516aab1",
+   "3b64f9f061b6",
+   "73b7bba66211",
+   "44fb25ff1825",
+   "63bb23c74605",
+   "8d6f3c6eea19",
+   "c9eeadf5a4fe",
+   "d27814722ed1"
+  ],
+  "reranked": [
+   {
+    "id": "991a25c61b90",
+    "relevance": 2
+   },
+   {
+    "id": "1efa852b84e5",
+    "relevance": 2
+   },
+   {
+    "id": "0fab6a2070a6",
+    "relevance": 1
+   },
+   {
+    "id": "d33d3c1c04b6",
+    "relevance": 1
+   },
+   {
+    "id": "bc5af16165d5",
+    "relevance": 1
+   },
+   {
+    "id": "0756c70f33a4",
+    "relevance": 1
+   },
+   {
+    "id": "1a16a4174968",
+    "relevance": 1
+   },
+   {
+    "id": "5b7328570816",
+    "relevance": 1
+   },
+   {
+    "id": "44fb25ff1825",
+    "relevance": 1
+   },
+   {
+    "id": "63bb23c74605",
+    "relevance": 1
+   },
+   {
+    "id": "709354a65325",
+    "relevance": 0
+   },
+   {
+    "id": "b4e4ac46c028",
+    "relevance": 0
+   },
+   {
+    "id": "a0227068352c",
+    "relevance": 0
+   },
+   {
+    "id": "e42be2da2aef",
+    "relevance": 0
+   },
+   {
+    "id": "fe4b5516aab1",
+    "relevance": 0
+   },
+   {
+    "id": "3b64f9f061b6",
+    "relevance": 0
+   },
+   {
+    "id": "73b7bba66211",
+    "relevance": 0
+   },
+   {
+    "id": "8d6f3c6eea19",
+    "relevance": 0
+   },
+   {
+    "id": "c9eeadf5a4fe",
+    "relevance": 0
+   },
+   {
+    "id": "d27814722ed1",
+    "relevance": 0
+   }
+  ],
+  "answer": "**Temperature:** Keep the chili at **57°C (135°F) or above** while it's on the line [1]. The lower 54°C (130°F) limit applies only to certain roasts, not chili [1].\n\n**How long:** These passages give **no maximum time** for hot holding as long as the chili stays at 135°F or above [1]. They also mention using time instead of temperature as the safety control (§3-501.19), but that section isn't included here, so I can't give you its time limits.\n\n**If the chili was made earlier, cooled, and is being reheated for the line:**\n- Heat it so all parts reach **at least 74°C (165°F) for 15 seconds** [2].\n- If you reheat it in a microwave, it must reach **74°C (165°F)**. Then rotate or stir it, cover it, and let it stand covered for **2 minutes** [2].\n- Reheat it quickly. It can't spend more than **2 hours** between 5°C (41°F) and the target temperature [2].\n- Commercially processed, packaged ready-to-eat chili from an inspected plant only needs to reach **at least 57°C (135°F)** when reheated [2].",
+  "sources": [
+   {
+    "n": 1,
+    "section": "3-501.16",
+    "title": "Time/Temperature Control for Safety Food, Hot and Cold Holding."
+   },
+   {
+    "n": 2,
+    "section": "3-403.11",
+    "title": "Reheating for Hot Holding. (part 1 of 2)"
+   }
+  ],
+  "seconds": {
+   "search": 8.7,
+   "answer": 12.7
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "We cooked a batch of rice for tomorrow. How fast does it have to cool down?",
+  "bm25": [
+   "fc5e695aad15",
+   "44fb25ff1825",
+   "0fab6a2070a6",
+   "1efa852b84e5",
+   "4f6bb1eda8e2",
+   "69a765768e97",
+   "3b64f9f061b6",
+   "9cbedfd6a02c"
+  ],
+  "dense": [
+   "fc5e695aad15",
+   "44fb25ff1825",
+   "0fab6a2070a6",
+   "c405e89e01fa",
+   "f58d25597d18",
+   "3b64f9f061b6",
+   "ba0c457c537f",
+   "1a16a4174968"
+  ],
+  "fused": [
+   "fc5e695aad15",
+   "44fb25ff1825",
+   "0fab6a2070a6",
+   "3b64f9f061b6",
+   "1efa852b84e5",
+   "f58d25597d18",
+   "69a765768e97",
+   "991a25c61b90",
+   "4f6bb1eda8e2",
+   "4579c019e227",
+   "b900c5bc8a0e",
+   "dac6bad87540",
+   "c405e89e01fa",
+   "8d6f3c6eea19",
+   "ba0c457c537f",
+   "d5fa146985b9",
+   "8db5fc7dc687",
+   "1a16a4174968",
+   "4fb8d54b0c45",
+   "1cd13dc810fc"
+  ],
+  "reranked": [
+   {
+    "id": "fc5e695aad15",
+    "relevance": 3
+   },
+   {
+    "id": "44fb25ff1825",
+    "relevance": 1
+   },
+   {
+    "id": "0fab6a2070a6",
+    "relevance": 1
+   },
+   {
+    "id": "3b64f9f061b6",
+    "relevance": 1
+   },
+   {
+    "id": "1efa852b84e5",
+    "relevance": 1
+   },
+   {
+    "id": "f58d25597d18",
+    "relevance": 1
+   },
+   {
+    "id": "69a765768e97",
+    "relevance": 1
+   },
+   {
+    "id": "991a25c61b90",
+    "relevance": 1
+   },
+   {
+    "id": "4579c019e227",
+    "relevance": 1
+   },
+   {
+    "id": "4fb8d54b0c45",
+    "relevance": 1
+   },
+   {
+    "id": "4f6bb1eda8e2",
+    "relevance": 0
+   },
+   {
+    "id": "b900c5bc8a0e",
+    "relevance": 0
+   },
+   {
+    "id": "dac6bad87540",
+    "relevance": 0
+   },
+   {
+    "id": "c405e89e01fa",
+    "relevance": 0
+   },
+   {
+    "id": "8d6f3c6eea19",
+    "relevance": 0
+   },
+   {
+    "id": "ba0c457c537f",
+    "relevance": 0
+   },
+   {
+    "id": "d5fa146985b9",
+    "relevance": 0
+   },
+   {
+    "id": "8db5fc7dc687",
+    "relevance": 0
+   },
+   {
+    "id": "1a16a4174968",
+    "relevance": 0
+   },
+   {
+    "id": "1cd13dc810fc",
+    "relevance": 0
+   }
+  ],
+  "answer": "Cooked rice counts as cooked time/temperature control for safety food. It has to cool in two stages [1]:\n\n1. **Stage 1:** Bring it from 57ºC (135ºF) to 21ºC (70°F) **within 2 hours** [1].\n2. **Stage 2:** Bring it from 57ºC (135ºF) to 5ºC (41°F) or less **within a total of 6 hours** [1].\n\nThe 6 hours are counted from 57ºC (135ºF) and include the first 2 hours. They are not 6 more hours after stage 1.\n\nThe passage doesn't say how to cool the rice (for example, shallow pans or ice baths), and it doesn't say what to do if you miss a deadline.",
+  "sources": [
+   {
+    "n": 1,
+    "section": "3-501.14",
+    "title": "Cooling."
+   }
+  ],
+  "seconds": {
+   "search": 12.1,
+   "answer": 9.5
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "Can a cook with diarrhea come to work if he stays away from the food?",
+  "bm25": [
+   "240c788a8cb6",
+   "0cc925ca3c20",
+   "362a04c8b01e",
+   "1ba6e151be31",
+   "8f7c6e2159a5",
+   "3fefe8d770b4",
+   "fd9d41cd6fa6",
+   "4a4095651998"
+  ],
+  "dense": [
+   "240c788a8cb6",
+   "8f7c6e2159a5",
+   "8977998c4a39",
+   "ca20d49e3124",
+   "362a04c8b01e",
+   "4c9a8f502876",
+   "7bd6473f6445",
+   "9300f822b094"
+  ],
+  "fused": [
+   "240c788a8cb6",
+   "8f7c6e2159a5",
+   "362a04c8b01e",
+   "0cc925ca3c20",
+   "4c9a8f502876",
+   "1ba6e151be31",
+   "435db99e6e7f",
+   "9300f822b094",
+   "8977998c4a39",
+   "35d5984df71f",
+   "ca20d49e3124",
+   "4d942f53e3e0",
+   "811845c8f01a",
+   "7bd6473f6445",
+   "be2000c5a90a",
+   "f43c99fb364a",
+   "2cedb52829ef",
+   "3fefe8d770b4",
+   "d8c6bb01b35f",
+   "e2ca702b8ff8"
+  ],
+  "reranked": [
+   {
+    "id": "8f7c6e2159a5",
+    "relevance": 3
+   },
+   {
+    "id": "d8c6bb01b35f",
+    "relevance": 3
+   },
+   {
+    "id": "240c788a8cb6",
+    "relevance": 2
+   },
+   {
+    "id": "ca20d49e3124",
+    "relevance": 2
+   },
+   {
+    "id": "362a04c8b01e",
+    "relevance": 1
+   },
+   {
+    "id": "0cc925ca3c20",
+    "relevance": 1
+   },
+   {
+    "id": "4c9a8f502876",
+    "relevance": 1
+   },
+   {
+    "id": "1ba6e151be31",
+    "relevance": 1
+   },
+   {
+    "id": "435db99e6e7f",
+    "relevance": 1
+   },
+   {
+    "id": "9300f822b094",
+    "relevance": 1
+   },
+   {
+    "id": "8977998c4a39",
+    "relevance": 1
+   },
+   {
+    "id": "35d5984df71f",
+    "relevance": 1
+   },
+   {
+    "id": "4d942f53e3e0",
+    "relevance": 1
+   },
+   {
+    "id": "811845c8f01a",
+    "relevance": 1
+   },
+   {
+    "id": "7bd6473f6445",
+    "relevance": 1
+   },
+   {
+    "id": "be2000c5a90a",
+    "relevance": 1
+   },
+   {
+    "id": "2cedb52829ef",
+    "relevance": 1
+   },
+   {
+    "id": "e2ca702b8ff8",
+    "relevance": 1
+   },
+   {
+    "id": "f43c99fb364a",
+    "relevance": 0
+   },
+   {
+    "id": "3fefe8d770b4",
+    "relevance": 0
+   }
+  ],
+  "answer": "**No.** Keeping him away from the food isn't enough. He has to stay out of the establishment entirely.\n\n- **He must report it.** Food employees have to tell the person in charge (PIC) if they have diarrhea [4], [2].\n- **The PIC must exclude him.** Under the Food Code, being \"excluded\" means kept out of the food establishment, which is stricter than being \"restricted\" to limited duties. The PIC must exclude a food employee who is \"Symptomatic with vomiting or diarrhea\" [1], [2]. The only exception is when the symptom comes from a noninfectious condition [1].\n- **He can come back when** either of these is true:\n  - He \"Is ASYMPTOMATIC for at least 24 hours\" [3], or\n  - He gives the PIC written medical documentation from a health practitioner stating the symptom is from a noninfectious condition [3].\n\n**Exception:** Different rules apply if he's diagnosed with an infection. For example, Norovirus may lead to restriction or continued exclusion after his symptoms stop [3], and hepatitis A and typhoid fever fall outside the rule above [3]. The passages provided don't fully cover those cases.",
+  "sources": [
+   {
+    "n": 1,
+    "section": "2-201.12",
+    "title": "Exclusions and Restrictions. (part 1 of 3)"
+   },
+   {
+    "n": 2,
+    "section": "2-201.11",
+    "title": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees. (part 4 of 5)"
+   },
+   {
+    "n": 3,
+    "section": "2-201.13",
+    "title": "Removal, Adjustment, or Retention of Exclusions and Restrictions. (part 1 of 11)"
+   },
+   {
+    "n": 4,
+    "section": "2-201.11",
+    "title": "Responsibility of Permit Holder, Person in Charge, and Conditional Employees. (part 1 of 5)"
+   }
+  ],
+  "seconds": {
+   "search": 12.2,
+   "answer": 10.4
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "What temperature do we need to cook chicken to?",
+  "bm25": [
+   "ba0c457c537f",
+   "1cd13dc810fc",
+   "44fb25ff1825",
+   "0fab6a2070a6",
+   "dac6bad87540",
+   "d33d3c1c04b6",
+   "69a765768e97",
+   "c36408f59033"
+  ],
+  "dense": [
+   "c405e89e01fa",
+   "1cd13dc810fc",
+   "dac6bad87540",
+   "d33d3c1c04b6",
+   "1a16a4174968",
+   "991a25c61b90",
+   "4579c019e227",
+   "44fb25ff1825"
+  ],
+  "fused": [
+   "1cd13dc810fc",
+   "dac6bad87540",
+   "d33d3c1c04b6",
+   "ba0c457c537f",
+   "44fb25ff1825",
+   "c405e89e01fa",
+   "1a16a4174968",
+   "4579c019e227",
+   "69a765768e97",
+   "0fab6a2070a6",
+   "8db5fc7dc687",
+   "991a25c61b90",
+   "fc5e695aad15",
+   "1efa852b84e5",
+   "ad6b5dcde26d",
+   "67a1a26dc2f9",
+   "4f6bb1eda8e2",
+   "3b64f9f061b6",
+   "63bb23c74605",
+   "413c73d10c23"
+  ],
+  "reranked": [
+   {
+    "id": "c405e89e01fa",
+    "relevance": 3
+   },
+   {
+    "id": "dac6bad87540",
+    "relevance": 2
+   },
+   {
+    "id": "1cd13dc810fc",
+    "relevance": 1
+   },
+   {
+    "id": "d33d3c1c04b6",
+    "relevance": 1
+   },
+   {
+    "id": "ba0c457c537f",
+    "relevance": 1
+   },
+   {
+    "id": "44fb25ff1825",
+    "relevance": 1
+   },
+   {
+    "id": "1a16a4174968",
+    "relevance": 1
+   },
+   {
+    "id": "4579c019e227",
+    "relevance": 1
+   },
+   {
+    "id": "69a765768e97",
+    "relevance": 1
+   },
+   {
+    "id": "0fab6a2070a6",
+    "relevance": 1
+   },
+   {
+    "id": "8db5fc7dc687",
+    "relevance": 1
+   },
+   {
+    "id": "991a25c61b90",
+    "relevance": 1
+   },
+   {
+    "id": "fc5e695aad15",
+    "relevance": 1
+   },
+   {
+    "id": "1efa852b84e5",
+    "relevance": 1
+   },
+   {
+    "id": "ad6b5dcde26d",
+    "relevance": 1
+   },
+   {
+    "id": "67a1a26dc2f9",
+    "relevance": 1
+   },
+   {
+    "id": "4f6bb1eda8e2",
+    "relevance": 1
+   },
+   {
+    "id": "3b64f9f061b6",
+    "relevance": 0
+   },
+   {
+    "id": "63bb23c74605",
+    "relevance": 0
+   },
+   {
+    "id": "413c73d10c23",
+    "relevance": 0
+   }
+  ],
+  "answer": "Cook chicken (POULTRY) to **74oC (165oF)** or above, for **< 1 second (instantaneous)** [1].\n\n- The same temperature applies to stuffed poultry and to any stuffing that contains poultry [1].\n- **If you cook raw chicken in a microwave** [2]:\n  1. Rotate or stir it during cooking, either throughout or midway.\n  2. Cover it to keep the surface moist.\n  3. Heat all parts of the food to at least 74oC (165oF).\n  4. Let it stand covered for 2 minutes after cooking so the temperature evens out.",
+  "sources": [
+   {
+    "n": 1,
+    "section": "3-401.11",
+    "title": "Raw Animal Foods. (part 2 of 5)"
+   },
+   {
+    "n": 2,
+    "section": "3-401.12",
+    "title": "Microwave Cooking."
+   }
+  ],
+  "seconds": {
+   "search": 11.5,
+   "answer": 8.6
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "Do I really need a separate sink just for washing hands?",
+  "bm25": [
+   "8319880eb357",
+   "e598fa3377e0",
+   "bfa8595a8824",
+   "88438c4fcc7c",
+   "6f11968c073f",
+   "3b203a5c8b77",
+   "6e63fbc3bd97",
+   "d2cd1c90cbfa"
+  ],
+  "dense": [
+   "0f6d843d6c23",
+   "1dd56e21ffce",
+   "b4769e4d4be6",
+   "bfa8595a8824",
+   "8319880eb357",
+   "4941ba2ebe50",
+   "a7556f067941",
+   "c342c583be68"
+  ],
+  "fused": [
+   "8319880eb357",
+   "bfa8595a8824",
+   "e598fa3377e0",
+   "88438c4fcc7c",
+   "b4769e4d4be6",
+   "3b203a5c8b77",
+   "0f6d843d6c23",
+   "6e63fbc3bd97",
+   "1fb059b8e2f9",
+   "a4c085825194",
+   "c342c583be68",
+   "7176bfe3fcd1",
+   "6f11968c073f",
+   "4941ba2ebe50",
+   "297dd4a6de6d",
+   "6b6634c9c5a4",
+   "780f1973f0a4",
+   "d2cd1c90cbfa",
+   "1dd56e21ffce",
+   "d09b1eb0edbb"
+  ],
+  "reranked": [
+   {
+    "id": "8319880eb357",
+    "relevance": 3
+   },
+   {
+    "id": "b4769e4d4be6",
+    "relevance": 3
+   },
+   {
+    "id": "7176bfe3fcd1",
+    "relevance": 3
+   },
+   {
+    "id": "bfa8595a8824",
+    "relevance": 2
+   },
+   {
+    "id": "0f6d843d6c23",
+    "relevance": 2
+   },
+   {
+    "id": "e598fa3377e0",
+    "relevance": 1
+   },
+   {
+    "id": "88438c4fcc7c",
+    "relevance": 1
+   },
+   {
+    "id": "3b203a5c8b77",
+    "relevance": 1
+   },
+   {
+    "id": "6e63fbc3bd97",
+    "relevance": 1
+   },
+   {
+    "id": "1fb059b8e2f9",
+    "relevance": 1
+   },
+   {
+    "id": "a4c085825194",
+    "relevance": 1
+   },
+   {
+    "id": "c342c583be68",
+    "relevance": 1
+   },
+   {
+    "id": "4941ba2ebe50",
+    "relevance": 1
+   },
+   {
+    "id": "6b6634c9c5a4",
+    "relevance": 1
+   },
+   {
+    "id": "780f1973f0a4",
+    "relevance": 1
+   },
+   {
+    "id": "1dd56e21ffce",
+    "relevance": 1
+   },
+   {
+    "id": "6f11968c073f",
+    "relevance": 0
+   },
+   {
+    "id": "297dd4a6de6d",
+    "relevance": 0
+   },
+   {
+    "id": "d2cd1c90cbfa",
+    "relevance": 0
+   },
+   {
+    "id": "d09b1eb0edbb",
+    "relevance": 0
+   }
+  ],
+  "answer": "Yes. You must have at least one dedicated handwashing sink.\n\n- **Required:** You must provide at least 1 HANDWASHING SINK. You also need enough of them for employees to use conveniently in the required areas, and no fewer than the law requires [5].\n- **Use it only for handwashing:** A handwashing sink \"may not be used for purposes other than handwashing.\" It must be \"accessible at all times for EMPLOYEE use\" [2].\n- **Other sinks can't be used to wash hands:** Employees may not wash their hands in a food-prep sink, a warewashing sink, or a service or mop sink [1][3].\n- **Keep handwashing supplies off other sinks:** Food-prep, utensil-washing and service sinks may not be stocked with the handwashing aids and devices meant for a handwashing sink [4].\n- **Automatic handwashing units:** If APPROVED and able to remove the kinds of soil in your operation, automatic handwashing facilities may replace additional handwashing sinks. This only applies if you already have at least 1 HANDWASHING SINK [5]. Use them according to the manufacturer's instructions [2].",
+  "sources": [
+   {
+    "n": 1,
+    "section": "2-301.15",
+    "title": "Where to Wash."
+   },
+   {
+    "n": 2,
+    "section": "5-205.11",
+    "title": "Using a Handwashing Sink."
+   },
+   {
+    "n": 3,
+    "section": "4-501.16",
+    "title": "Warewashing Sinks, Use Limitation."
+   },
+   {
+    "n": 4,
+    "section": "6-301.13",
+    "title": "Handwashing Aids and Devices, Use Restrictions."
+   },
+   {
+    "n": 5,
+    "section": "5-203.11",
+    "title": "Handwashing Sinks."
+   }
+  ],
+  "seconds": {
+   "search": 9.2,
+   "answer": 9.6
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "How many days can we keep opened deli meat in the walk-in?",
+  "bm25": [
+   "c05d4a39cec1",
+   "525a565eec51",
+   "86cb4bf5f508",
+   "9f6c33272a4d",
+   "0cc925ca3c20",
+   "bc5af16165d5",
+   "8ce1e8006dd2",
+   "405974cd8c32"
+  ],
+  "dense": [
+   "c05d4a39cec1",
+   "c3882d88a895",
+   "86cb4bf5f508",
+   "75fb9684058f",
+   "c36408f59033",
+   "3ae6b34ca629",
+   "9423590ab550",
+   "405974cd8c32"
+  ],
+  "fused": [
+   "c05d4a39cec1",
+   "86cb4bf5f508",
+   "c36408f59033",
+   "405974cd8c32",
+   "9f6c33272a4d",
+   "03daee733c9a",
+   "8d6f3c6eea19",
+   "454c0104a413",
+   "c9eeadf5a4fe",
+   "35d5984df71f",
+   "9423590ab550",
+   "3b64f9f061b6",
+   "c405e89e01fa",
+   "4fb8d54b0c45",
+   "3ae6b34ca629",
+   "525a565eec51",
+   "0cc925ca3c20",
+   "bc5af16165d5",
+   "991a25c61b90",
+   "5b7328570816"
+  ],
+  "reranked": [
+   {
+    "id": "c05d4a39cec1",
+    "relevance": 3
+   },
+   {
+    "id": "03daee733c9a",
+    "relevance": 2
+   },
+   {
+    "id": "86cb4bf5f508",
+    "relevance": 1
+   },
+   {
+    "id": "c36408f59033",
+    "relevance": 1
+   },
+   {
+    "id": "9f6c33272a4d",
+    "relevance": 1
+   },
+   {
+    "id": "9423590ab550",
+    "relevance": 1
+   },
+   {
+    "id": "3b64f9f061b6",
+    "relevance": 1
+   },
+   {
+    "id": "4fb8d54b0c45",
+    "relevance": 1
+   },
+   {
+    "id": "3ae6b34ca629",
+    "relevance": 1
+   },
+   {
+    "id": "991a25c61b90",
+    "relevance": 1
+   },
+   {
+    "id": "405974cd8c32",
+    "relevance": 0
+   },
+   {
+    "id": "8d6f3c6eea19",
+    "relevance": 0
+   },
+   {
+    "id": "454c0104a413",
+    "relevance": 0
+   },
+   {
+    "id": "c9eeadf5a4fe",
+    "relevance": 0
+   },
+   {
+    "id": "35d5984df71f",
+    "relevance": 0
+   },
+   {
+    "id": "c405e89e01fa",
+    "relevance": 0
+   },
+   {
+    "id": "525a565eec51",
+    "relevance": 0
+   },
+   {
+    "id": "0cc925ca3c20",
+    "relevance": 0
+   },
+   {
+    "id": "bc5af16165d5",
+    "relevance": 0
+   },
+   {
+    "id": "5b7328570816",
+    "relevance": 0
+   }
+  ],
+  "answer": "**Up to 7 days** after opening, if the walk-in keeps it at **5ºC (41ºF) or less** [1].\n\n- **Day 1 is the day you open it:** The day you open the original package counts as Day 1 [1]. For example, a package opened on Monday must be eaten, sold or thrown out by the end of Sunday.\n- **Label it:** If you'll keep it more than 24 hours, mark the package with the date or day by which it must be eaten, sold or discarded [1].\n- **The manufacturer's date can be shorter:** Your date can't go past the manufacturer's use-by date if that date is based on food safety [1].\n- **Mixed items keep the oldest date:** If you combine the meat with other ingredients, like in a sandwich or salad, the mix takes the date of the ingredient that was opened or made first [2].\n- **Other ways to mark:** You can mark the day you opened the package and have a procedure to throw it out by the last allowed day [2]. Deli meat is specifically named as food that gets rewrapped often. For that kind of food, you can use a different marking method if your regulatory authority approves it [2].\n\nThe passages mention exceptions in paragraphs (E)–(G), but I wasn't given that text, so check those before relying on this.",
+  "sources": [
+   {
+    "n": 1,
+    "section": "3-501.17",
+    "title": "Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (part 1 of 4)"
+   },
+   {
+    "n": 2,
+    "section": "3-501.17",
+    "title": "Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (part 2 of 4)"
+   }
+  ],
+  "seconds": {
+   "search": 11.7,
+   "answer": 11.7
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ },
+ {
+  "question": "What is the best recipe for sourdough bread?",
+  "bm25": [
+   "5850a4a5c3d1",
+   "ce1a5809f91b",
+   "5431d02e2796",
+   "a5703242e74f",
+   "548e432e8766",
+   "5c00c7f56350",
+   "7c558a308cbe",
+   "4fb8d54b0c45"
+  ],
+  "dense": [
+   "ce1a5809f91b",
+   "a5703242e74f",
+   "353ecd3fcb0f",
+   "50035b2c9e13",
+   "a9188e8a517a",
+   "1a16a4174968",
+   "b6ae69bffced",
+   "b900c5bc8a0e"
+  ],
+  "fused": [
+   "ce1a5809f91b",
+   "a5703242e74f",
+   "50035b2c9e13",
+   "4fb8d54b0c45",
+   "5850a4a5c3d1",
+   "5431d02e2796",
+   "5c00c7f56350",
+   "74a44bb8ef45",
+   "d33d3c1c04b6",
+   "b50075e72734",
+   "4c9a8f502876",
+   "bf72a1d3f24e",
+   "a82c7fc0c05c",
+   "b46d1cd7500e",
+   "92f639771f9f",
+   "699e60255a0b",
+   "dbd9bdb1c698",
+   "353ecd3fcb0f",
+   "a11057b61e9e",
+   "548e432e8766"
+  ],
+  "reranked": [
+   {
+    "id": "4fb8d54b0c45",
+    "relevance": 1
+   },
+   {
+    "id": "5c00c7f56350",
+    "relevance": 1
+   },
+   {
+    "id": "ce1a5809f91b",
+    "relevance": 0
+   },
+   {
+    "id": "a5703242e74f",
+    "relevance": 0
+   },
+   {
+    "id": "50035b2c9e13",
+    "relevance": 0
+   },
+   {
+    "id": "5850a4a5c3d1",
+    "relevance": 0
+   },
+   {
+    "id": "5431d02e2796",
+    "relevance": 0
+   },
+   {
+    "id": "74a44bb8ef45",
+    "relevance": 0
+   },
+   {
+    "id": "d33d3c1c04b6",
+    "relevance": 0
+   },
+   {
+    "id": "b50075e72734",
+    "relevance": 0
+   },
+   {
+    "id": "4c9a8f502876",
+    "relevance": 0
+   },
+   {
+    "id": "bf72a1d3f24e",
+    "relevance": 0
+   },
+   {
+    "id": "a82c7fc0c05c",
+    "relevance": 0
+   },
+   {
+    "id": "b46d1cd7500e",
+    "relevance": 0
+   },
+   {
+    "id": "92f639771f9f",
+    "relevance": 0
+   },
+   {
+    "id": "699e60255a0b",
+    "relevance": 0
+   },
+   {
+    "id": "dbd9bdb1c698",
+    "relevance": 0
+   },
+   {
+    "id": "353ecd3fcb0f",
+    "relevance": 0
+   },
+   {
+    "id": "a11057b61e9e",
+    "relevance": 0
+   },
+   {
+    "id": "548e432e8766",
+    "relevance": 0
+   }
+  ],
+  "answer": "The Food Code passages I can search do not answer this. Check with your local regulatory authority.",
+  "sources": [],
+  "seconds": {
+   "search": 4.3,
+   "answer": 0.0
+  },
+  "models": {
+   "rerank": "claude-haiku-5-5",
+   "answer": "claude-opus-5-5"
+  }
+ }
+]

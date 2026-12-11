@@ -1,0 +1,6 @@
+anthropic>=1.0
+fastembed>=0.9
+numpy>=2.0
+py-rust-stemmers>=0.1
+pymupdf>=1.26
+pytest>=8
